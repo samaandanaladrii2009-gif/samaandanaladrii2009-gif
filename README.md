@@ -1,4 +1,7 @@
 
+https://github.com/user-attachments/assets/bdd2c782-940a-48c0-831e-3c2723b03e25
+
+
 # Hi, I'm Sama Adnan Al-Adraii 👋
 
 A curious and passionate programmer combining a strong foundation in web development with a growing interest in **Artificial Intelligence**. I enjoy turning practical ideas into real, scalable projects.
